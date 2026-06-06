@@ -9,7 +9,9 @@ description: "Task list template for feature implementation"
 
 **Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, contracts/
 
-**Tests**: The examples below include test tasks. Tests are OPTIONAL - only include them if explicitly requested in the feature specification.
+**Tests**: Testing is NON-NEGOTIABLE per constitution. Every substantial code task MUST include associated test tasks. Tests validate learning objectives and prevent regressions.
+
+**Comments**: All functions and non-obvious logic require doc comments and inline comments per constitution standards.
 
 **Organization**: Tasks are grouped by user story to enable independent implementation and testing of each story.
 
